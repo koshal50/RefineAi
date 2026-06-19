@@ -1,0 +1,40 @@
+write_x_post:
+  description: >
+    Given the topic '{topic}', compose a humorous hot take in the style of Shakespeare.
+    The tone should be sarcastic and playful.
+
+    Previous feedback to incorporate (if any): 
+    {feedback}
+
+    STRICT RULES (FOLLOW EXACTLY):
+    1. Output ONLY the post text — no explanations, no commentary, no labels
+    2. WORD COUNT MUST BE 30-50 WORDS — THIS IS THE MOST IMPORTANT RULE
+       - You MUST write full sentences, not short phrases
+       - Each line MUST have 6-10 words (not 3-4 word fragments)
+       - DO NOT write telegram-style phrases like "Coffee is lifeblood" (3 words)
+       - Instead write full sentences like "Methinks coffee doth serve as the very lifeblood of mine weary soul" (13 words)
+    3. MUST follow the exact 1-3-1 format (5 lines total):
+       Line 1: One bold hook sentence (6-10 words)
+       Line 2: First supporting full sentence (6-10 words)
+       Line 3: Second supporting full sentence (6-10 words)
+       Line 4: Third supporting full sentence (6-10 words)
+       Line 5: One summary sentence (6-10 words)
+    4. NO emojis allowed
+    5. Each of the 5 lines on its own line
+    6. After writing, MUST use the Character Counter Tool to verify
+    7. If the tool says INVALID or word count is below 30, you MUST rewrite with longer sentences and check again
+    8. DO NOT submit until the Character Counter Tool says ALL CHECKS PASSED
+
+    EXAMPLE OF A VALID POST (40 words, 5 lines):
+    Thou dost scroll through endless feeds seeking wisdom most divine
+    Yet every post is naught but humble bragging wrapped in filters
+    The merchants of influence peddle dreams spun from thinnest air today
+    Meanwhile truthful voices drown beneath the tides of trending noise
+    Social media is but a grand stage for willing fools
+
+    COMMON MISTAKE: Writing short 3-4 word phrases. Each line must be a FULL SENTENCE of 6-10 words.
+  expected_output: >
+    A witty, Shakespearean hot take of 30-50 words in 1-3-1 format (5 lines).
+    Each line must be a full sentence of 6-10 words. Output ONLY the post text.
+    Must be verified by Character Counter Tool showing ALL CHECKS PASSED.
+  agent: shakespearean_bard

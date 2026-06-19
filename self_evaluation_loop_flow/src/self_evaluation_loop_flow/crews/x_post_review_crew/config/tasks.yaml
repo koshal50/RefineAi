@@ -1,0 +1,25 @@
+verify_x_post:
+  description: >
+    Verify that the given X post meets ALL of the following criteria strictly:
+    1. CHARACTER COUNT: Must be between 180 and 380 characters (inclusive).
+       Use the Character Counter Tool to count the exact characters.
+    2. NO EMOJIS: The post must contain zero emojis of any kind.
+    3. PURE POST ONLY: The output must contain only the post itself — no labels,
+       no explanations, no prefixes like "Here is the post:" etc.
+    4. 1-3-1 FORMAT: The post must have exactly 5 lines:
+       - Line 1: One bold hook statement
+       - Lines 2-4: Three supporting points (one per line)
+       - Line 5: One summary sentence
+
+    If ANY criterion fails, set valid to False and provide specific,
+    actionable feedback explaining exactly what is wrong and how to fix it.
+    Include the actual character count in your feedback.
+
+    If ALL criteria are met, set valid to True.
+
+    X Post to Verify: 
+    {x_post}
+  expected_output: >
+    valid: True/False
+    feedback: Specific actionable feedback if invalid, or "Post meets all criteria" if valid.
+  agent: x_post_verifier
