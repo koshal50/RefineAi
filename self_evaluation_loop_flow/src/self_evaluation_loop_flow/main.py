@@ -350,3 +350,17 @@ def plot():
 
 if __name__ == "__main__":
     kickoff()
+    print(f"\n  Starting flow with topic: '{topic}'\n")
+
+    shakespeare_flow = ShakespeareXPostFlow()
+    shakespeare_flow.state.topic = topic
+    shakespeare_flow.kickoff()
+
+
+def plot():
+    shakespeare_flow = ShakespeareXPostFlow()
+    shakespeare_flow.plot()
+
+
+if __name__ == "__main__":
+    kickoff()

@@ -1,11 +1,18 @@
+# Prevent CrewAI from injecting cache_breakpoint for non-Anthropic providers (Groq fix)
+try:
+    import crewai.llms.cache as _crewai_cache
+    _crewai_cache.mark_cache_breakpoint = lambda msg: msg
+except (ImportError, AttributeError):
+    pass
+
 from crewai import Agent, Crew, LLM, Process, Task
 from crewai.project import CrewBase, agent, crew, task
 from self_evaluation_loop_flow.tools.CharacterCounterTool import CharacterCounterTool
 
 groq_llm = LLM(
-    model="groq/llama-3.3-70b-versatile",
+    model="groq/openai/gpt-oss-120b",
+    provider="groq",
 )
-
 
 @CrewBase
 class ShakespeareanXPostCrew:
