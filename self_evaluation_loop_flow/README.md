@@ -30,7 +30,7 @@ This command will install CrewAI and its necessary dependencies, allowing you to
 
 ### Customizing
 
-**Add your `OPENAI_API_KEY` into the `.env` file**
+**Add your `GROQ_API_KEY` into the `.env` file**
 
 - Modify `src/flow_self_evalulation_loop/config/agents.yaml` to define your agents.
 - Modify `src/flow_self_evalulation_loop/config/tasks.yaml` to define your tasks.
@@ -43,6 +43,9 @@ To kickstart your crew of AI agents and begin task execution, run this from the 
     
 ```bash
 crewai flow kickoff 
+```
+```bash
+uv run kickoff  
 ```
 
 
